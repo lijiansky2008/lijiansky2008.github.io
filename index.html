@@ -19,6 +19,10 @@
   <meta property="og:description" content="AI methods, VPP applications and deployment challenges. A companion research guide to the 2026 review by Li, Wang and Liu.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://lijiansky2008.github.io/">
+  <link rel="alternate" hreflang="en" href="https://lijiansky2008.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html">
+  <link rel="alternate" hreflang="es" href="https://lijiansky2008.github.io/centrales-electricas-virtuales-ia.html">
+  <link rel="alternate" hreflang="x-default" href="https://lijiansky2008.github.io/">
   <link rel="canonical" href="https://lijiansky2008.github.io/">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b2440'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-15h-7z' fill='%2372e0cf'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
@@ -29,11 +33,12 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="#main">JIAN LI <span>/ RESEARCH</span></a><nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#guide">Reading guide</a><a href="#citation">Cite</a></nav></header>
+<nav class="languages" aria-label="Guide language"><a lang="en" hreflang="en" href="https://lijiansky2008.github.io/" aria-current="page">English</a> <a lang="zh-Hans" hreflang="zh-Hans" href="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html">简体中文</a> <a lang="es" hreflang="es" href="https://lijiansky2008.github.io/centrales-electricas-virtuales-ia.html">Español</a></nav>
 <main id="main">
   <section class="hero" aria-labelledby="title">
     <div class="eyebrow">ENERGIES · 2026 · OPEN-ACCESS REVIEW</div>
     <h1 id="title">AI-Driven<br>Virtual Power Plants<span>A Comprehensive Review</span></h1>
-    <p class="lead">Connecting AI methods, energy-system tasks and the architectures that support deployment.</p>
+    <p class="lead">How do virtual power plants (VPPs) use artificial intelligence to forecast demand, schedule batteries and bid in electricity markets? A reading guide to the open-access review.</p>
     <p class="authors">Jian Li · Chenxi Wang · Yonghe Liu</p>
     <p class="affiliation">Department of Computer Science and Engineering<br>The University of Texas at Arlington</p>
     <div class="actions"><a class="button primary" href="https://doi.org/10.3390/en19041084">Read the published paper</a><a class="button secondary" href="#citation">Get the citation</a></div>
@@ -54,6 +59,7 @@
     <div class="table-wrap" tabindex="0" role="region" aria-label="AI methods discussed in the review"><table><caption>Method families discussed in Section 3</caption><thead><tr><th scope="col">Method family</th><th scope="col">Role discussed in the review</th></tr></thead><tbody><tr><th scope="row">Machine learning</th><td>Data-driven prediction from operational and market information.</td></tr><tr><th scope="row">Deep learning</th><td>Learning complex temporal and spatial patterns.</td></tr><tr><th scope="row">Reinforcement learning</th><td>Sequential decisions for control, scheduling and market participation.</td></tr><tr><th scope="row">Hybrid approaches</th><td>Combining learning, optimization and control methods.</td></tr></tbody></table></div>
     <p class="note">These categories organize the literature; they do not establish a universal ranking of algorithms. Performance claims should be checked against the original studies and their assumptions.</p>
     <div class="question"><h3>Where should I start with reinforcement learning for VPP scheduling?</h3><p>Begin with the reinforcement-learning discussion in Section 3 and the scheduling discussion in Section 4. When following the cited studies, compare their objectives, constraints, uncertainty assumptions and evaluation settings before choosing a method.</p></div>
+    <div class="question"><h3>How do VPPs use forecasts to bid in electricity markets?</h3><p>A forecast estimates the generation or demand a VPP can expect. A bid turns that estimate into a market commitment. Read Sections 4.1 and 4.3 together to see how prediction errors, battery flexibility and market rules affect the decisions in the studies reviewed.</p></div>
     <div class="question"><h3>What makes deployment challenging?</h3><p>The review discusses data quality, interpretability, coordination at scale and cyber-physical resilience, alongside cloud, edge and communication architectures. Section 6 sets out research challenges and future directions.</p></div>
     <p class="source">Source for this guide: <a href="https://doi.org/10.3390/en19041084">Li, Wang &amp; Liu (2026)</a>. Specific experimental findings remain attributable to the original studies cited in the review.</p>
     </div>

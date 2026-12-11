@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 虚拟电厂综述｜人工智能在预测、优化调度与电力市场竞价中的应用</title>
+  <meta name="description" content="AI 如何用于虚拟电厂？这份中文论文导读按功率预测、储能调度、电力市场竞价和云边部署梳理研究问题，附开放获取全文、章节索引和引用格式。">
+  <link rel="canonical" href="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html">
+  <link rel="alternate" hreflang="en" href="https://lijiansky2008.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html">
+  <link rel="alternate" hreflang="es" href="https://lijiansky2008.github.io/centrales-electricas-virtuales-ia.html">
+  <link rel="alternate" hreflang="x-default" href="https://lijiansky2008.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI 虚拟电厂综述｜人工智能在预测、优化调度与电力市场竞价中的应用">
+  <meta property="og:description" content="AI 如何用于虚拟电厂？这份中文论文导读按功率预测、储能调度、电力市场竞价和云边部署梳理研究问题，附开放获取全文、章节索引和引用格式。">
+  <meta property="og:url" content="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html", "name": "AI 虚拟电厂综述｜人工智能在预测、优化调度与电力市场竞价中的应用", "description": "AI 如何用于虚拟电厂？这份中文论文导读按功率预测、储能调度、电力市场竞价和云边部署梳理研究问题，附开放获取全文、章节索引和引用格式。", "inLanguage": "zh-Hans", "about": {"@type": "ScholarlyArticle", "@id": "https://doi.org/10.3390/en19041084", "headline": "AI-Driven Virtual Power Plants: A Comprehensive Review", "inLanguage": "en"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><a class="brand" href="/">JIAN LI <span>/ RESEARCH</span></a><nav aria-label="中文导读"><a href="#guide">论文导读</a><a href="#citation">引用</a></nav></header>
+<nav class="languages" aria-label="导读语言"><a lang="en" hreflang="en" href="https://lijiansky2008.github.io/">English</a> <a lang="zh-Hans" hreflang="zh-Hans" href="https://lijiansky2008.github.io/ai-virtual-power-plant-zh.html" aria-current="page">简体中文</a> <a lang="es" hreflang="es" href="https://lijiansky2008.github.io/centrales-electricas-virtuales-ia.html">Español</a></nav>
+<main id="main">
+  <section class="hero">
+    <div class="eyebrow">Energies · 开放获取综述</div>
+    <h1>AI 虚拟电厂<span>从功率预测到调度与市场竞价</span></h1>
+    <p class="lead">虚拟电厂（VPP）把光伏、风电、储能和可调负荷聚合起来。当天气预报改变时，运营者要回答三个不同的问题：明天能提供多少电力？电池该何时充放电？在电力市场上可以承诺多少？这篇综述沿着这些决策梳理人工智能方法。</p>
+    <p lang="en"><cite>AI-Driven Virtual Power Plants: A Comprehensive Review</cite></p>
+    <p class="authors">Jian Li · Chenxi Wang · Yonghe Liu</p>
+    <p class="record">2026 年 2 月 20 日 · <i>Energies</i> 19(4), 1084</p>
+    <div class="actions"><a class="button primary" href="https://doi.org/10.3390/en19041084">阅读英文论文</a><a class="button secondary" href="#citation">引用这篇论文</a></div>
+  </section>
+  <section class="section" id="guide"><div class="section-label">论文导读</div><div><h2>按研究问题阅读</h2>
+    <div class="question"><h3>虚拟电厂如何预测发电量和负荷？</h3><p>风光出力和用电负荷随天气、时间与地点变化。阅读预测研究时，可以先区分预测对象和时间尺度，再看模型输入了哪些历史数据。论文比较了深度学习捕捉时序和空间关系的不同做法。</p><p class="source">第 3.2、4.1 节</p></div>
+<div class="question"><h3>强化学习如何用于虚拟电厂优化调度？</h3><p>预测给出未来可能的出力，调度决定资源何时行动。以电池为例，本时段放电会减少下一时段可用的能量。读这些研究时，重点看算法如何表示荷电状态、运行约束和跨时段目标，以及多个资源如何协调。</p><p class="source">第 3.3、4.2 节</p></div>
+<div class="question"><h3>虚拟电厂怎样参与电力市场竞价？</h3><p>同一个出力预测可以对应不同的报价策略。想研究日前市场，可从价格预测和投标的关系入手，再对照论文讨论的强化学习与优化方法，比较它们如何处理价格波动和履约风险。</p><p class="source">第 4.3 节</p></div>
+<div class="question"><h3>聚合资源之后，控制应放在云端还是边缘？</h3><p>把电池和可调负荷聚合起来，还要决定哪些控制动作需要本地及时执行，哪些计划适合集中计算。论文从延迟、可扩展性和通信依赖比较云端、边缘及分层架构。</p><p class="source">第 4.4、5.3、6 节</p></div>
+  </div></section>
+  <section class="section" id="citation"><div class="section-label">引用</div><div><h2>引用这篇论文</h2>
+    <p>如果引用本文对 AI 方法或虚拟电厂应用的分类，请引用正式发表的英文综述。若引用某种算法的具体误差、收益或实验结果，可沿对应章节查找原始研究。</p>
+    <p class="citation" lang="en">Li, J., Wang, C., &amp; Liu, Y. (2026). AI-Driven Virtual Power Plants: A Comprehensive Review. <i>Energies</i>, 19(4), 1084. <a href="https://doi.org/10.3390/en19041084">https://doi.org/10.3390/en19041084</a></p>
+    <div class="actions"><a class="button primary" href="citation.bib" download>下载 BibTeX</a><a class="button secondary" href="citation.ris" download>下载 RIS</a></div>
+  </div></section>
+</main>
+<footer><span>Jian Li · 中文导读</span><a href="https://doi.org/10.3390/en19041084">期刊原文</a></footer>
+</body>
+</html>

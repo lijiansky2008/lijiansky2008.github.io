@@ -3,3 +3,7 @@
 @media(max-width:700px){.top,main,footer{padding-inline:22px}.top{flex-wrap:wrap;padding-block:20px}nav{gap:1.1rem}.hero{padding-top:42px}.section{grid-template-columns:1fr;gap:16px;padding-block:36px}h1{font-size:clamp(2.45rem,9vw,3.8rem)}h2{font-size:1.75rem}.section-label{padding:0}.button{width:100%}.citation{padding:18px}footer{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.top,nav,.actions,.skip,footer{display:none}main{max-width:none;padding:0}.hero{padding-top:0}h1{font-size:30pt}.section{grid-template-columns:1fr;gap:8px;padding:20px 0}a{color:inherit}.table-wrap{overflow:visible}}
+
+.languages { max-width: 1180px; margin: 0 auto; padding: 12px 44px 0; justify-content: flex-end; flex-wrap: wrap; gap: 1.2rem; }
+.languages a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+@media (max-width: 700px) { .languages { padding-inline: 22px; } }
