@@ -1,8 +1,14 @@
 # Virtual power plant storage dispatch and market bidding
 
-v1 · 2026-12-11 · [Web](https://lijiansky2008.github.io/vpp-storage-bidding-studies.html) · [CSV](https://lijiansky2008.github.io/vpp-storage-bidding-studies.csv) · [Li, Wang & Liu (2026)](https://doi.org/10.3390/en19041084)
+v1.1 · 2026-12-11 · [Web](https://lijiansky2008.github.io/vpp-storage-bidding-studies.html) · [CSV](https://lijiansky2008.github.io/vpp-storage-bidding-studies.csv) · [Li, Wang & Liu (2026)](https://doi.org/10.3390/en19041084)
 
 ## Storage dispatch and market bidding
+
+Discharging a battery can meet a current commitment while reducing the energy available in the next interval. Scheduling tracks stored energy and power limits. Bidding adds a delivery question: can the portfolio supply the offered quantity within equipment and network limits? Li, Wang and Liu (2026) review scheduling in Section 4.2 and bidding in Section 4.3. [Published review, §§ 4.2–4.3](https://doi.org/10.3390/en19041084)
+
+- **When can the battery discharge?** Gao and Yi model state of charge, charging and discharging limits, and vehicle availability in a VPP with stationary storage and electric vehicles (Eqs. 18–27). [Original study 37](https://doi.org/10.3390/pr13092755)
+- **Can a day-ahead bid be delivered?** In a simulated IEEE 13-bus network with batteries, Stanojev and colleagues project the actions of a learned bidding policy onto a feasible set. [Original study 23](https://doi.org/10.1109/smartgridcomm57358.2023.10333971)
+- **What capacity remains after a market clears?** Mao and colleagues update bids as day-ahead and real-time markets clear. Their 24-hour simulation assumes perfect forecasts of ancillary-service prices, an important condition for interpreting revenue. [Original study 83](https://doi.org/10.3389/fenrg.2024.1473180)
 
 Ten studies from the published VPP review. Eight model virtual power plants directly. Two examine storage scheduling in microgrids. Reference numbers and sections follow the published review.
 
@@ -35,6 +41,12 @@ Ten studies from the published VPP review. Eight model virtual power plants dire
 
 ## 虚拟电厂储能调度与市场竞价
 
+放电可以兑现当前时段的承诺，也会降低下一时段的可用电量。调度模型需要跟踪荷电状态和充放电功率，报价模型还要检查承诺的电量能否在设备与电网约束下交付。Li、Wang 与 Liu（2026）在第 4.2 节梳理调度与运行优化，在第 4.3 节讨论竞价与交易策略。 [综述原文，第 4.2–4.3 节](https://doi.org/10.3390/en19041084)
+
+- **电池何时能放电？** Gao 与 Yi 在固定储能和电动车联合调度算例中给出荷电状态、充放电功率及车辆可用时间约束（式 18–27）。 [原始研究 37](https://doi.org/10.3390/pr13092755)
+- **日前报价能否交付？** Stanojev 等在含电池的 IEEE 13 节点算例中，用安全层把学习策略给出的动作投影到可行域。 [原始研究 23](https://doi.org/10.1109/smartgridcomm57358.2023.10333971)
+- **成交后还能承诺多少容量？** Mao 等按日前和实时市场的出清结果滚动更新报价。其 24 小时算例假设辅助服务价格预测无误差，解读收益时应保留这个前提。 [原始研究 83](https://doi.org/10.3389/fenrg.2024.1473180)
+
 选自正式发表的综述。8 篇直接研究虚拟电厂，2 篇比较微电网储能调度方法。序号和章节均沿用期刊正式版。
 
 ### 虚拟电厂研究
@@ -65,6 +77,12 @@ Ten studies from the published VPP review. Eight model virtual power plants dire
 - [86] 题名、两位作者与算例均取自综述引用的 2023 年第一版。通用 DOI 可能指向题名和作者列表均已更新的修订记录。
 
 ## Programación del almacenamiento y ofertas en el mercado
+
+Descargar una batería permite cumplir un compromiso presente y reduce la energía disponible en el siguiente intervalo. La programación sigue el estado de carga y los límites de potencia. Al ofertar, el operador también debe comprobar si puede entregar la energía comprometida dentro de los límites de los equipos y de la red. Li, Wang y Liu (2026) estudian la programación en la sección 4.2 y las ofertas en la sección 4.3. [Revisión publicada, §§ 4.2–4.3](https://doi.org/10.3390/en19041084)
+
+- **¿Cuándo puede descargarse la batería?** Gao y Yi modelan el estado de carga, los límites de potencia y la disponibilidad de vehículos en una central con almacenamiento fijo y vehículos eléctricos (ecs. 18–27). [Estudio original 37](https://doi.org/10.3390/pr13092755)
+- **¿Puede entregarse la energía ofertada?** En una simulación de la red IEEE de 13 nodos con baterías, Stanojev y colaboradores proyectan las acciones de una política de ofertas sobre un conjunto factible. [Estudio original 23](https://doi.org/10.1109/smartgridcomm57358.2023.10333971)
+- **¿Qué capacidad queda tras la casación?** Mao y colaboradores actualizan las ofertas a medida que se casan los mercados diario y en tiempo real. Su simulación de 24 horas supone previsiones exactas de los precios de los servicios auxiliares, un supuesto relevante al interpretar los ingresos. [Estudio original 83](https://doi.org/10.3389/fenrg.2024.1473180)
 
 Diez estudios de la revisión publicada. Ocho modelan centrales eléctricas virtuales y dos analizan la programación del almacenamiento en microrredes. La numeración y las secciones corresponden a la revisión publicada.
 
